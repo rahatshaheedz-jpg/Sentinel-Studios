@@ -1,4 +1,5 @@
 name: Deploy website to GitHub Pages
+# Builds website/ with Vite and publishes website/dist (Settings > Pages > Source: GitHub Actions)
 
 on:
   push:
