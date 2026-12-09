@@ -8,7 +8,7 @@ import DartSendButton from '@/components/ui/dart-send-button'
 import './cards.css'
 
 const u = (id: string, alt: string) => ({ src: `https://images.unsplash.com/photo-${id}?w=1200&q=75&auto=format&fit=crop`, alt })
-const toContact = () => { location.href = '/contact.html' }
+const toContact = () => { location.href = 'contact.html' }
 
 // Copy comes from the old services rows; stats are the service's own deliverables, no invented numbers
 const SERVICES: ReadingMorphCardProps[] = [

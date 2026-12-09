@@ -62,15 +62,15 @@ host._root.render(
       brand={{ name: 'Sentinel', href: '/' }}
       navLinks={{
         left: [
-          { label: 'Services', href: '/services.html' },
-          { label: 'Work', href: '/work.html' }
+          { label: 'Services', href: 'services.html' },
+          { label: 'Work', href: 'work.html' }
         ],
         right: [
-          { label: 'Process', href: '/process.html' },
-          { label: 'About', href: '/about.html', active: true }
+          { label: 'Process', href: 'process.html' },
+          { label: 'About', href: 'about.html', active: true }
         ]
       }}
-      navCta={{ label: 'Start a project', href: '/contact.html' }}
+      navCta={{ label: 'Start a project', href: 'contact.html' }}
       navStatus={{ label: 'Creative', detail: 'Studio' }}
       // The logo's own split: SEN in red, TINEL in white (the hero joins the two lines without a space: one word)
       name={{ first: 'Sen', last: 'tinel' }}
@@ -83,7 +83,7 @@ host._root.render(
       // shortcut: the shield logo stands in for a cut-out portrait, swap for a real team photo (transparent PNG) when there is one
       portrait={{ src: shield, width: 760, height: 920, alt: 'The Sentinel Studios shield' }}
       books={BOOKS}
-      bookCard={{ href: '/services.html', open: 'Open', close: 'Close and show the next service', folio: 'Sentinel Studios' }}
+      bookCard={{ href: 'services.html', open: 'Open', close: 'Close and show the next service', folio: 'Sentinel Studios' }}
       letter={{
         eyebrow: 'A note to our clients',
         greeting: 'Dear client,',
