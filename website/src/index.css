@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+html, body { background: #0E0E0E; }
+
+/*
+ * Sentinel colours over the Elias block. `html` raises specificity above the block's own <style>, which loads later.
+ * The block was drawn for a cream page, so the few spots that sit on light paper get the dark ink back.
+ */
+html [data-slot='elias'],
+html .ea-hero {
+  --color-ea-page: #0E0E0E;
+  --color-ea-ink: #FFFFFF;
+  --color-ea-accent: #C8102E;
+  --color-ea-muted: #A8A8A8;
+  --color-ea-paper: #171717;
+}
+html .ea-splash { --color-ea-ink: #0E0E0E; --color-ea-page: #FFFFFF; }
+html .ea-letter-sheet,
+html .ea-book-3d { --color-ea-ink: #171412; --color-ea-muted: #77716e; }
+html .ea-cta { border-color: rgb(255 255 255 / 0.3); }
+html .ea-wax-seal { background: radial-gradient(circle at 35% 30%, #F0213F, #C8102E 55%, #8E0B20); }
+
+/*
+ * The shield stands in for a person, and at portrait size it hid the T of TINEL. Smaller, it sits in the gap
+ * between the intro and the T, under SEN, so the whole name stays readable.
+ */
+html .ea-portrait { top: auto; bottom: 0; height: 66%; left: 8cqw; }
+@media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
+  html .ea-portrait {
+    height: calc(var(--ea-portrait-h) * 0.7);
+    left: calc(272 * var(--ea-u));
+  }
+}

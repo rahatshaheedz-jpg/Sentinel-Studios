@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentinel Studios: video, motion and content</title>
+<meta name="description" content="Sentinel Studios is a creative studio for video editing, motion design and short-form content.">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<div class="loader" aria-hidden="true"><div><img src="/assets/icon.svg" alt=""><span class="count">0</span></div><small>Sentinel Studios · loading</small></div>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="/services.html"><span class="roll"><span>Services</span><span aria-hidden="true">Services</span></span></a>
+      <a href="/work.html"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+      <a class="mark" href="/" aria-label="Sentinel Studios home">Sentinel</a>
+      <a href="/process.html"><span class="roll"><span>Process</span><span aria-hidden="true">Process</span></span></a>
+      <a href="/about.html"><span class="roll"><span>About</span><span aria-hidden="true">About</span></span></a>
+    </nav>
+    <a class="go" href="/contact.html"><span class="go-label">Start a project</span><span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="tunnel" aria-hidden="true"><canvas></canvas></div>
+    <div class="content">
+      <span class="eyebrow">Creative studio</span>
+      <h1>We keep <span class="red">watch</span> over your brand.</h1>
+      <p>Sentinel Studios edits video, designs motion and makes short-form content that stops the scroll and keeps people watching.</p>
+      <div class="cta">
+        <a class="btn" href="/contact.html">Start a project →</a>
+        <a class="btn ghost" href="/work.html">See our work</a>
+      </div>
+    </div>
+    <div class="hint">Hold to speed up</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div>
+    <span>Video editing</span><span>Motion design</span><span>Short-form</span><span>Brand identity</span>
+    <span>Video editing</span><span>Motion design</span><span>Short-form</span><span>Brand identity</span>
+  </div></div>
+
+  <div id="deal"></div>
+
+  <section class="creed">
+    <div class="wrap">
+      <span class="eyebrow">The creed</span>
+      <h2>We edit with<br><span data-cycle="pace,story,craft,nerve">pace</span></h2>
+      <div class="cta" style="display:flex;gap:14px;margin-top:48px;flex-wrap:wrap">
+        <a class="btn" href="/services.html">What we do →</a>
+        <a class="btn ghost" href="/process.html">How we work</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/logo.svg" alt="Sentinel Studios" width="170" height="28">
+    <nav aria-label="Social"><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">Instagram</a></nav>
+    <span>© 2026 Sentinel Studios</span>
+  </div>
+</footer>
+
+<script type="module">
+  import { mountTunnel } from "./tunnel.js";
+  // shortcut: branded placeholder tiles, replace with real work thumbnails in public/assets/tunnel/
+  mountTunnel(document.querySelector(".hero .tunnel"), {
+    images: [1, 2, 3, 4, 5, 6].map((n) => `/assets/tunnel/tile-${n}.jpg`),
+    background: "#0E0E0E", lineColor: "#C8102E", lineOpacity: 30,
+  });
+</script>
+<script type="module" src="/site.js"></script>
+<script type="module" src="/src/cards.tsx"></script>
+</body>
+</html>
