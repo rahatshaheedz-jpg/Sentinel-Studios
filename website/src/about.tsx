@@ -59,7 +59,7 @@ host._root ??= createRoot(host)
 host._root.render(
   <StrictMode>
     <Elias
-      brand={{ name: 'Sentinel', href: '/' }}
+      brand={{ name: 'Sentinel', href: './' }}
       navLinks={{
         left: [
           { label: 'Services', href: 'services.html' },

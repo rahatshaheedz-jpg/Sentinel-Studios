@@ -40,8 +40,9 @@ const SERVICES: ReadingMorphCardProps[] = [
 
 // Process steps 1-4 as the stacked display cards; short lines because the card keeps text on one line
 const STACK = ['', 'translate-x-4 translate-y-10 sm:translate-x-12', 'translate-x-8 translate-y-20 sm:translate-x-24', 'translate-x-12 translate-y-30 sm:translate-x-36']
-const LIFT = ['hover:-translate-y-10', 'hover:-translate-y-1', 'hover:translate-y-10', 'hover:translate-y-20']
-const dim = "before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 before:left-0 before:top-0"
+// focus: twins of each hover: so a tap (which focuses the card) lifts it on touch screens
+const LIFT = ['hover:-translate-y-10 focus:-translate-y-10', 'hover:-translate-y-1 focus:-translate-y-1', 'hover:translate-y-10 focus:translate-y-10', 'hover:translate-y-20 focus:translate-y-20']
+const dim = "before:absolute before:w-[100%] before:outline-1 before:rounded-xl before:outline-border before:h-[100%] before:content-[''] before:bg-blend-overlay before:bg-background/50 grayscale-[100%] hover:before:opacity-0 focus:before:opacity-0 before:transition-opacity before:duration-700 hover:grayscale-0 focus:grayscale-0 before:left-0 before:top-0"
 const STEPS: [ReactNode, string, string][] = [
   [<MessageSquare className="size-4 text-white" />, 'Brief', 'Goals, audience, deadline'],
   [<Lightbulb className="size-4 text-white" />, 'Concept', 'A plan before heavy work'],
